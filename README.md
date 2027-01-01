@@ -1,5 +1,7 @@
 # SmartHealth Appointment Management System
 
+[![Django checks](https://github.com/pallavivhalgade/smart-health-appointment/actions/workflows/ci.yml/badge.svg)](https://github.com/pallavivhalgade/smart-health-appointment/actions/workflows/ci.yml)
+
 A Django application for managing appointments between patients and doctors, with role-based dashboards and an educational symptom checker.
 
 [Live browsing demo](https://smart-health-appointment-pi.vercel.app) · [Source code](https://github.com/pallavivhalgade/smart-health-appointment)
@@ -43,6 +45,8 @@ flowchart TD
 </details>
 
 ## Overview
+
+For a quick walkthrough, open the public browsing demo to explore fictional doctor profiles, specialization filters and the educational symptom helper. Registration and appointment creation are intentionally disabled in this demo; use the local setup below to try the complete booking workflow.
 
 Patients can register, browse doctors by specialization, book a time slot, and manage their appointments. Doctors can review requests, update appointment status, and add notes. Each account can access its own appointments and symptom history.
 
@@ -123,7 +127,7 @@ python manage.py makemigrations --check --dry-run
 python manage.py test
 ```
 
-Tests cover cancelled-slot reuse, duplicate active bookings, date limits, elapsed slots, authorization, registration rollback, CSRF, logout, demo write restrictions, and symptom-history isolation. GitHub Actions runs these checks on pushes and pull requests.
+Tests cover cancelled-slot reuse, duplicate active bookings, date limits, elapsed slots, authorization, registration rollback, CSRF, logout, demo write restrictions, and symptom-history isolation. GitHub Actions runs these checks on pushes and pull requests. [A recorded successful CI run](https://github.com/pallavivhalgade/smart-health-appointment/actions/runs/44483500849) passed static collection, Django system checks, migration checks and the Django test suite for revision `e544e490b1440d5360038931cf7a5cfb85c401ae`.
 
 ## Deployment
 
